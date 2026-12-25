@@ -1,0 +1,9 @@
+level = "debug"
+target = "stdout"
+color = "auto"
+file_name = "./totem.log"
+file_size_limit = 0
+syslog_network = "unixgram"
+syslog_address = "/dev/log"
+syslog_encoding = "local"
+syslog_facility = 4
